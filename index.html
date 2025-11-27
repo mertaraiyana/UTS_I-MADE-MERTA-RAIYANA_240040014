@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ini Judul Tab</title>
+    
+    <style>
+        body {
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .btnLogin {
+            background-color: #ffffff; 
+            padding: 20px;
+            border: 1px solid #000; 
+            width: 300px;
+            border-radius: 5px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #008CBA;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #006f94;
+        }
+
+        .error {
+            color: red;
+            text-align: center;
+            display: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="btnLogin">
+        <h2>Ini Judul</h2>
+
+        <p class="error" id="errorMsg">Username dan Password tidak boleh kosong.</p>
+
+        <form onsubmit="return validateForm()">
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    <script src="javaScript.js"></script>
+
+</body>
+</html>
